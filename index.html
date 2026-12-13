@@ -97,7 +97,7 @@ footer p{margin:6px 0}
 <div class="wrap">
 <main class="grid" id="grid"></main>
 <footer>
-<p>To install from a download, open the APK on your phone and allow installs from your browser or files app when Android asks. A new version installs over the old one and keeps your data. The Windows installer is not signed yet: choose <b>More info → Run anyway</b>. Report problems via <a href="https://github.com/vivekmanivel/android-apps/issues">GitHub Issues</a>; never post personal or company information there.</p>
+<p>To install from a download, open the APK on your phone and allow installs from your browser or files app when Android asks. A new version installs over the old one and keeps your data. The Windows installer is not signed yet: choose <b>More info → Run anyway</b>. Report problems via <a href="https://github.com/usualylabs/android-apps/issues">GitHub Issues</a>; never post personal or company information there.</p>
 <p>Privacy: this page collects nothing and sets no cookies; your theme choice is remembered only in your browser. Each app has its own privacy note.</p>
 <p>© 2026 Usualy Labs. Source code of the interactive HTML tools and the home page is MIT licensed; bundled libraries and fonts keep their own licences, listed in each project. The Android apps, and the Usualy Labs name, logo and artwork, are not open source and all rights are reserved. Data and reference material come from public sources, credited in each app, and remain the property of their owners under their own terms. Google Play is a trademark of Google LLC.</p>
 </footer>
@@ -105,7 +105,7 @@ footer p{margin:6px 0}
 <script src="apps.js"></script>
 <script>
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const REPO='https://github.com/vivekmanivel/android-apps';
+const REPO='https://github.com/usualylabs/android-apps';
 document.getElementById('grid').innerHTML=(window.APPS||[]).slice().sort((a,b)=>a.title.localeCompare(b.title,"en-GB")).map(a=>`<article class="card">
 <div class="head">${a.icon?`<img src="${esc(a.icon)}" alt="" width="60" height="60">`:''}<div><h2>${esc(a.title)}</h2><div class="meta">v${esc(a.version)} · ${esc(a.category)} · released ${esc(a.released)} · ${esc(a.requires)}</div></div></div>
 <p>${esc(a.summary)}</p>

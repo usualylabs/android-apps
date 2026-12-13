@@ -10,7 +10,7 @@ slug=$1; ver=$2; shift 2; files=("$@"); notes=${NOTES:-}
 title=$(grep -A1 "\"slug\": \"$slug\"" apps.js | sed -n 's/.*"title": "\(.*\)".*/\1/p')
 [ -n "$notes" ] && cp "$notes" "apps/$slug/CHANGELOG.md"
 
-body="$title $ver. Changes: https://github.com/vivekmanivel/android-apps/blob/main/apps/$slug/CHANGELOG.md"
+body="$title $ver. Changes: https://github.com/usualylabs/android-apps/blob/main/apps/$slug/CHANGELOG.md"
 if gh release view "$slug" >/dev/null 2>&1; then
   # Remove the previous files, then upload the new ones
   for old in $(gh release view "$slug" --json assets -q '.assets[].name'); do
@@ -38,4 +38,4 @@ awk -v s="$slug" -v v="$ver" -v d="$(date +%F)" -v a="$apk" -v m="$msi" '
 git add -A
 git diff --cached --quiet || git commit -m "$title $ver"
 git push
-echo "Published: https://vivekmanivel.github.io/android-apps/ (updates in about a minute)"
+echo "Published: https://usualylabs.github.io/android-apps/ (updates in about a minute)"

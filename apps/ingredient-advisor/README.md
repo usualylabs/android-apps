@@ -13,7 +13,7 @@ Point the camera at the ingredients list on a UK food package. The app reads the
 This is a prototype. Information only, not medical or dietary advice: always check the label yourself if you have an allergy.
 
 ## Install
-Download the APK from the [Android Apps page](https://vivekmanivel.github.io/android-apps/) and open it on your phone. Android 8.0 or later. A new version installs over the old one and keeps your data.
+Download the APK from the [Android Apps page](https://usualylabs.github.io/android-apps/) and open it on your phone. Android 8.0 or later. A new version installs over the old one and keeps your data.
 
 ## Changes
 See [CHANGELOG.md](CHANGELOG.md).

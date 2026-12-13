@@ -10,7 +10,7 @@
 - **Desktop companion** that pairs and syncs over your home Wi-Fi, never through a cloud.
 
 ## Install
-From the [Android Apps page](https://vivekmanivel.github.io/android-apps/):
+From the [Android Apps page](https://usualylabs.github.io/android-apps/):
 - **Phone:** download the APK and open it. Android 8.0 or later. A new version installs over the old one and keeps your data.
 - **Windows laptop:** download the Windows installer (`.msi`) and run it. It is not signed yet, so choose **More info → Run anyway**.
 
@@ -18,5 +18,5 @@ From the [Android Apps page](https://vivekmanivel.github.io/android-apps/):
 See [CHANGELOG.md](CHANGELOG.md).
 
 ## Guide and screenshots
-- [User guide](https://vivekmanivel.github.io/android-apps/apps/expense-planner/user-guide.html), with demo videos.
+- [User guide](https://usualylabs.github.io/android-apps/apps/expense-planner/user-guide.html), with demo videos.
 - Screenshots at Galaxy S26 Ultra size in [store/launch](store/launch) (Play-ready 1440 × 2880 copies in [store/launch/play-1440x2880](store/launch/play-1440x2880)); the screenshots currently on Google Play are in [store/current](store/current). All use invented demo data.

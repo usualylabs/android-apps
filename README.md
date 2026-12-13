@@ -1,6 +1,6 @@
 # Android Apps
 
-Free Android apps by Usualy Labs: **https://vivekmanivel.github.io/android-apps/**
+Free Android apps by Usualy Labs: **https://usualylabs.github.io/android-apps/**
 
 One tile per app, each linking to its latest APK, its readme and its changes. Only the latest approved version of each app is public.
 

@@ -29,7 +29,7 @@ Expense Planner keeps your household's money records on your own devices. There 
 ## 1. Getting started
 
 **Install**
-- Android: from Google Play, or the APK from the [download page](https://vivekmanivel.github.io/android-apps/).
+- Android: from Google Play, or the APK from the [download page](https://usualylabs.github.io/android-apps/).
 - Windows: the `.msi` installer from the same page.
 
 **The setup journey** runs the first time you open the app. Every step can be changed later in **More**. It asks for:
@@ -280,7 +280,7 @@ The Google Play version uses ordinary alarms, which can be a few minutes late. T
 - **Privacy:** no analytics, crash reports, adverts or tracking. The app never contacts the developer.
   - On a phone, the database is encrypted with a key held by Android's secure key store.
   - On a computer, the key comes from your passphrase.
-  - The full policy is in **More → Data and privacy** and at the [privacy page](https://vivekmanivel.github.io/android-apps/apps/expense-planner/privacy.html). **More → About** explains the security in detail.
+  - The full policy is in **More → Data and privacy** and at the [privacy page](https://usualylabs.github.io/android-apps/apps/expense-planner/privacy.html). **More → About** explains the security in detail.
 - **Purge deleted items:** deleted items are kept so you can undo, and so your other devices learn of the deletion. After a backup you can remove them for good.
 - **Versions:**
   - **Google Play:** no text-message reading, no exact alarms.
