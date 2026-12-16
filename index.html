@@ -90,7 +90,7 @@ footer p{margin:6px 0}
 <div class="bar"><a class="home" href="/"><img src="usualy-labs-icon.png" alt="" width="32" height="32">Usualy <span>Labs</span></a><button class="btn" id="themeBtn" type="button" title="Switch between automatic, light and dark">Theme: Auto</button></div>
 <div class="intro">
 <h1>Android apps</h1>
-<p class="lede">Free Android apps by Usualy Labs. Each card always links to the latest version. No accounts, nothing collected.</p>
+<p class="lede">Free Android apps by Usualy Labs. Each card always links to the latest version. No accounts, no cookies, no personal data.</p>
 <a class="play" href="https://play.google.com/store/apps/dev?id=8431941512791971504">Usualy Labs on Google Play →</a>
 </div>
 </header>
@@ -98,7 +98,7 @@ footer p{margin:6px 0}
 <main class="grid" id="grid"></main>
 <footer>
 <p>To install from a download, open the APK on your phone and allow installs from your browser or files app when Android asks. A new version installs over the old one and keeps your data. The Windows installer is not signed yet: choose <b>More info → Run anyway</b>. Report problems via <a href="https://github.com/usualylabs/android-apps/issues">GitHub Issues</a>; never post personal or company information there.</p>
-<p>Privacy: this page collects nothing and sets no cookies; your theme choice is remembered only in your browser. Each app has its own privacy note.</p>
+<p>Privacy: this page sets no cookies and collects nothing about you; visits are counted anonymously with Cloudflare Web Analytics; your theme choice is remembered only in your browser. Each app has its own privacy note.</p>
 <p>© 2026 Usualy Labs. Source code of the interactive HTML tools and the home page is MIT licensed; bundled libraries and fonts keep their own licences, listed in each project. The Android apps, and the Usualy Labs name, logo and artwork, are not open source and all rights are reserved. Data and reference material come from public sources, credited in each app, and remain the property of their owners under their own terms. Google Play is a trademark of Google LLC.</p>
 </footer>
 </div>
@@ -117,4 +117,5 @@ function getTheme(){try{return localStorage.getItem('tools-theme')||'auto'}catch
 document.getElementById('themeBtn').onclick=()=>{const o=['auto','light','dark'],n=o[(o.indexOf(getTheme())+1)%3];try{localStorage.setItem('tools-theme',n)}catch(e){}applyTheme(n)};
 applyTheme(getTheme());
 </script>
+<!-- Cloudflare Web Analytics: anonymous visit counts, no cookies --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "8d0ed6864a9345b99be82d6d0a6d77e7"}'></script>
 </body></html>
